@@ -1,0 +1,20 @@
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.13.0
+scikit-learn==1.4.2
+xgboost==2.0.3
+
+# Hardware libraries (Raspberry Pi Only)
+# RPi.GPIO==0.7.1
+# smbus2==0.4.3
+# adafruit-blinka==8.38.0
+# adafruit-circuitpython-ads1x15==2.2.23
+# adafruit-circuitpython-bmp280==3.1.2
+# adafruit-circuitpython-ina219==3.4.15
+# Adafruit-DHT==1.4.0
+
+# Training only (run on PC)
+tensorflow==2.16.1
+
+# Inference on Pi
+# tflite-runtime==2.14.0
